@@ -1,8 +1,20 @@
-import 'package:android/routes.dart';
+
+import 'package:android/home_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(MaterialApp(
-    onGenerateRoute: RouteGenerator.generateRoute,
-  ));
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const MaterialApp(
+      title: "pertemuan-5",
+      home: HomePage(),
+      debugShowCheckedModeBanner: false,
+    );
+  }
 }
